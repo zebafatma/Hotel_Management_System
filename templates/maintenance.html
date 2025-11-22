@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+  <h2>Maintenance Issues</h2>
+  <table border="1">
+    <tr>
+      <th>ID</th>
+      <th>Room ID</th>
+      <th>Issue</th>
+      <th>Status</th>
+    </tr>
+    {% for issue in issues %}
+    <tr>
+      <td>{{ issue.maintenance_id }}</td>
+      <td>{{ issue.room_id }}</td>
+      <td>{{ issue.issue_description }}</td>
+      <td>{{ issue.status }}</td>
+    </tr>
+    {% endfor %}
+  </table>
+{% endblock %}
